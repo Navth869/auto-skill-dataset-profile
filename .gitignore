@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.csv
+*.tsv
+*.jsonl
+!examples/*
+.DS_Store
